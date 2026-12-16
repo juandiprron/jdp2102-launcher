@@ -1,0 +1,16 @@
+{
+ "instances": [
+  {
+   "id": "momento-zero",
+   "name": "\ud835\udcdc\ud835\udcde\ud835\udcdc\ud835\udcd4\ud835\udcdd\ud835\udce3\ud835\udcde \ud835\udce9\ud835\udcd4\ud835\udce1\ud835\udf53",
+   "version": "1.0.0",
+   "description": "En este mundo, el tiempo es tu vida. Cada jugador empieza con un reloj. Cuando llega a 00:00... est\u00e1s muerto.",
+   "minecraft": "1.21.1",
+   "loader": "fabric",
+   "icon": "https://raw.githubusercontent.com/juandiprron/jdp2102-launcher/main/instances/momento-zero/icon.png",
+   "manifest": "https://raw.githubusercontent.com/juandiprron/jdp2102-launcher/main/instances/momento-zero/manifest.json",
+   "public": false,
+   "players": []
+  }
+ ]
+}
