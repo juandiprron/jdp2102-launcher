@@ -10,7 +10,12 @@
    "icon": "https://raw.githubusercontent.com/juandiprron/jdp2102-launcher/main/instances/momento-zero/icon.png",
    "manifest": "https://raw.githubusercontent.com/juandiprron/jdp2102-launcher/main/instances/momento-zero/manifest.json",
    "public": false,
-   "players": []
+   "players": [
+    {
+     "name": "Sunnvy7",
+     "uuid": "e2db145a64cd4838860a61cf6a6c754e"
+    }
+   ]
   }
  ]
 }
