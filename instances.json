@@ -14,8 +14,13 @@
     {
      "name": "Sunnvy7",
      "uuid": "e2db145a64cd4838860a61cf6a6c754e"
+    },
+    {
+     "name": "JDP2102",
+     "uuid": "ddd757eab9fd415aa387e3dbe58db1e2"
     }
-   ]
+   ],
+   "background": "https://raw.githubusercontent.com/juandiprron/jdp2102-launcher/main/instances/momento-zero/background.png"
   }
  ]
 }
