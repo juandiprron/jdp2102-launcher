@@ -17,6 +17,19 @@
     }
    ],
    "background": "https://raw.githubusercontent.com/juandiprron/jdp2102-launcher/main/instances/momento-zero/background.png"
+  },
+  {
+   "id": "manhunt",
+   "name": "ManHunt",
+   "version": "1.0.0",
+   "description": "X Cazadores tratan de atrapar a X Runners antes que se pasen el Juego (Dark53x - JDP2102)",
+   "minecraft": "26.1.2",
+   "loader": "fabric",
+   "icon": "https://raw.githubusercontent.com/juandiprron/jdp2102-launcher/main/instances/manhunt/icon.png",
+   "background": "https://raw.githubusercontent.com/juandiprron/jdp2102-launcher/main/instances/manhunt/background.png",
+   "manifest": "https://raw.githubusercontent.com/juandiprron/jdp2102-launcher/main/instances/manhunt/manifest.json",
+   "public": false,
+   "players": []
   }
  ]
 }
