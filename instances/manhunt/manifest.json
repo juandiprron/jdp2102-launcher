@@ -1,0 +1,956 @@
+{
+ "id": "manhunt",
+ "name": "ManHunt",
+ "version": "1.0.0",
+ "minecraft": "26.1.2",
+ "loader": "fabric",
+ "loader_version": null,
+ "news": "X Cazadores tratan de atrapar a X Runners antes que se pasen el Juego (Dark53x - JDP2102)",
+ "files": [
+  {
+   "path": "command_history.txt",
+   "sha1": "d359456b74a26e19e939ac19ed8927950e8801e7",
+   "url": "https://github.com/juandiprron/jdp2102-launcher/releases/download/manhunt-v1.0.0/d359456b74-command_history.txt"
+  },
+  {
+   "path": "options.txt",
+   "sha1": "57b253899c5894a2f1b336055f9163dd4f021eb7",
+   "url": "https://github.com/juandiprron/jdp2102-launcher/releases/download/manhunt-v1.0.0/57b253899c-options.txt"
+  },
+  {
+   "path": "realms_persistence.json",
+   "sha1": "f0c50fcae4b7a5871ece02ac80c4f7845940a414",
+   "url": "https://github.com/juandiprron/jdp2102-launcher/releases/download/manhunt-v1.0.0/f0c50fcae4-realms_persistence.json"
+  },
+  {
+   "path": "servers.dat",
+   "sha1": "4a36dfb48f1f16652a4e82846a7364d816e59513",
+   "url": "https://github.com/juandiprron/jdp2102-launcher/releases/download/manhunt-v1.0.0/4a36dfb48f-servers.dat"
+  },
+  {
+   "path": "servers.dat_old",
+   "sha1": "4a36dfb48f1f16652a4e82846a7364d816e59513",
+   "url": "https://github.com/juandiprron/jdp2102-launcher/releases/download/manhunt-v1.0.0/4a36dfb48f-servers.dat_old"
+  },
+  {
+   "path": "servers.essential.dat",
+   "sha1": "304aaf61dbcb2415cf1499519d3be767fa811f15",
+   "url": "https://github.com/juandiprron/jdp2102-launcher/releases/download/manhunt-v1.0.0/304aaf61db-servers.essential.dat"
+  },
+  {
+   "path": "usercache.json",
+   "sha1": "f75991e9592d21813b07bcdb9f4af06908bfb9f5",
+   "url": "https://github.com/juandiprron/jdp2102-launcher/releases/download/manhunt-v1.0.0/f75991e959-usercache.json"
+  },
+  {
+   "path": "config/appleskin.json5",
+   "sha1": "a838f54303b91a5b03b748d31ef15d5b7169284a",
+   "url": "https://github.com/juandiprron/jdp2102-launcher/releases/download/manhunt-v1.0.0/a838f54303-appleskin.json5"
+  },
+  {
+   "path": "config/dynamic_fps.json",
+   "sha1": "5f36b2ea290645ee34d943220a14b54ee5ea5be5",
+   "url": "https://github.com/juandiprron/jdp2102-launcher/releases/download/manhunt-v1.0.0/5f36b2ea29-dynamic_fps.json"
+  },
+  {
+   "path": "config/ferritecore.mixin.properties",
+   "sha1": "aafd66bf7a4957b81edab38a7d9dd791dd8b44b5",
+   "url": "https://github.com/juandiprron/jdp2102-launcher/releases/download/manhunt-v1.0.0/aafd66bf7a-ferritecore.mixin.properties"
+  },
+  {
+   "path": "config/immediatelyfast.json",
+   "sha1": "ddd4424b88e1a9c2dbab3608f81c5e05dae3bdf8",
+   "url": "https://github.com/juandiprron/jdp2102-launcher/releases/download/manhunt-v1.0.0/ddd4424b88-immediatelyfast.json"
+  },
+  {
+   "path": "config/lithium.properties",
+   "sha1": "38f2993a7d80d0a6a25eb6182bd6898af24a16eb",
+   "url": "https://github.com/juandiprron/jdp2102-launcher/releases/download/manhunt-v1.0.0/38f2993a7d-lithium.properties"
+  },
+  {
+   "path": "config/modmenu.json",
+   "sha1": "d1f10fbacb91be7ec9b84ad261059c9fb4e5d62f",
+   "url": "https://github.com/juandiprron/jdp2102-launcher/releases/download/manhunt-v1.0.0/d1f10fbacb-modmenu.json"
+  },
+  {
+   "path": "config/skinlayers.json",
+   "sha1": "9552e0366319f47881639dbcb36713bbfad98a58",
+   "url": "https://github.com/juandiprron/jdp2102-launcher/releases/download/manhunt-v1.0.0/9552e03663-skinlayers.json"
+  },
+  {
+   "path": "config/sodium-extra-options.json",
+   "sha1": "8f3505abcea2b558f62e0b64dbc3712345374055",
+   "url": "https://github.com/juandiprron/jdp2102-launcher/releases/download/manhunt-v1.0.0/8f3505abce-sodium-extra-options.json"
+  },
+  {
+   "path": "config/sodium-extra.properties",
+   "sha1": "e90b2514226a0624cf42112b42477f9872598b89",
+   "url": "https://github.com/juandiprron/jdp2102-launcher/releases/download/manhunt-v1.0.0/e90b251422-sodium-extra.properties"
+  },
+  {
+   "path": "config/sodium-fingerprint.json",
+   "sha1": "b4acd0b1d2fa1b4d2fd516f5da2b508913cc7c49",
+   "url": "https://github.com/juandiprron/jdp2102-launcher/releases/download/manhunt-v1.0.0/b4acd0b1d2-sodium-fingerprint.json"
+  },
+  {
+   "path": "config/sodium-mixins.properties",
+   "sha1": "5455463ee999b945c1cff8ae90f2b705e19fb86c",
+   "url": "https://github.com/juandiprron/jdp2102-launcher/releases/download/manhunt-v1.0.0/5455463ee9-sodium-mixins.properties"
+  },
+  {
+   "path": "config/sodium-options.json",
+   "sha1": "a6ffc5e46e0186cb0e43b1f37fc880f385e3182e",
+   "url": "https://github.com/juandiprron/jdp2102-launcher/releases/download/manhunt-v1.0.0/a6ffc5e46e-sodium-options.json"
+  },
+  {
+   "path": "config/transition.json",
+   "sha1": "8b50cd4b9956dc3443acd38e47f80e23ff7712f5",
+   "url": "https://github.com/juandiprron/jdp2102-launcher/releases/download/manhunt-v1.0.0/8b50cd4b99-transition.json"
+  },
+  {
+   "path": "config/trender.json",
+   "sha1": "1ecd2edb27bfbc69f24e0cd52d3a22f98bdce8f0",
+   "url": "https://github.com/juandiprron/jdp2102-launcher/releases/download/manhunt-v1.0.0/1ecd2edb27-trender.json"
+  },
+  {
+   "path": "config/yacl.json5",
+   "sha1": "622920f29084efcd3a8d0b2a0ea0756fece182d2",
+   "url": "https://github.com/juandiprron/jdp2102-launcher/releases/download/manhunt-v1.0.0/622920f290-yacl.json5"
+  },
+  {
+   "path": "config/zoomify.json",
+   "sha1": "d9a9878c8753f2580a0b43eb6afd7c6dfec31902",
+   "url": "https://github.com/juandiprron/jdp2102-launcher/releases/download/manhunt-v1.0.0/d9a9878c87-zoomify.json"
+  },
+  {
+   "path": "data/fabric_default_resource_packs.json",
+   "sha1": "498110c8067a11039e1770abd7a9441280c2d23a",
+   "url": "https://github.com/juandiprron/jdp2102-launcher/releases/download/manhunt-v1.0.0/498110c806-fabric_default_resource_packs.json"
+  },
+  {
+   "path": "debug/disconnect-2026-12-14_21.52.05-client.txt",
+   "sha1": "2d1d25ec95d163eb7be2328d0187dfcede5ed532",
+   "url": "https://github.com/juandiprron/jdp2102-launcher/releases/download/manhunt-v1.0.0/2d1d25ec95-disconnect-2026-12-14_21.52.05-client.txt"
+  },
+  {
+   "path": "fancymenu_data/dragger_metas.json",
+   "sha1": "bf21a9e8fbc5a3846fb05b4fa0859e0917b2202f",
+   "url": "https://github.com/juandiprron/jdp2102-launcher/releases/download/manhunt-v1.0.0/bf21a9e8fb-dragger_metas.json"
+  },
+  {
+   "path": "fancymenu_data/last_world.fmdata",
+   "sha1": "c315cd401343d6fe6f246fd2d879a9a2d969525d",
+   "url": "https://github.com/juandiprron/jdp2102-launcher/releases/download/manhunt-v1.0.0/c315cd4013-last_world.fmdata"
+  },
+  {
+   "path": "logs/2026-12-14-1.log.gz",
+   "sha1": "7907d1cd2a89cb5171cb9b5ee78e38d3e1db0968",
+   "url": "https://github.com/juandiprron/jdp2102-launcher/releases/download/manhunt-v1.0.0/7907d1cd2a-2026-12-14-1.log.gz"
+  },
+  {
+   "path": "logs/2026-12-14-2.log.gz",
+   "sha1": "3798fdda0bee4b5720f118edd0cc78229f0bb1b2",
+   "url": "https://github.com/juandiprron/jdp2102-launcher/releases/download/manhunt-v1.0.0/3798fdda0b-2026-12-14-2.log.gz"
+  },
+  {
+   "path": "logs/2026-12-14-3.log.gz",
+   "sha1": "532849047b53732c8293d57432b07bd3a08ed5dd",
+   "url": "https://github.com/juandiprron/jdp2102-launcher/releases/download/manhunt-v1.0.0/532849047b-2026-12-14-3.log.gz"
+  },
+  {
+   "path": "logs/2026-12-14-4.log.gz",
+   "sha1": "97dc414d8e8508c7602ffdfaeadb5ca55059d6c7",
+   "url": "https://github.com/juandiprron/jdp2102-launcher/releases/download/manhunt-v1.0.0/97dc414d8e-2026-12-14-4.log.gz"
+  },
+  {
+   "path": "logs/2026-12-14-5.log.gz",
+   "sha1": "411b6ab27b4e6c434448ad1b69c93eaeae9e2de3",
+   "url": "https://github.com/juandiprron/jdp2102-launcher/releases/download/manhunt-v1.0.0/411b6ab27b-2026-12-14-5.log.gz"
+  },
+  {
+   "path": "logs/2026-12-14-6.log.gz",
+   "sha1": "8ef9cbe9df072b42cfcf668dfb9e73cb3ff63f35",
+   "url": "https://github.com/juandiprron/jdp2102-launcher/releases/download/manhunt-v1.0.0/8ef9cbe9df-2026-12-14-6.log.gz"
+  },
+  {
+   "path": "logs/2026-12-14-7.log.gz",
+   "sha1": "3da4f37f4dafb159e58e1987b41cfb26b4a62f12",
+   "url": "https://github.com/juandiprron/jdp2102-launcher/releases/download/manhunt-v1.0.0/3da4f37f4d-2026-12-14-7.log.gz"
+  },
+  {
+   "path": "logs/latest.log",
+   "sha1": "53754e7c2bceb96b2589559ff0f494fa6ed3129e",
+   "url": "https://github.com/juandiprron/jdp2102-launcher/releases/download/manhunt-v1.0.0/53754e7c2b-latest.log"
+  },
+  {
+   "path": "logs/launcher_log.txt",
+   "sha1": "6957f75c56757db93a6fb50ad2509eb87194c2fe",
+   "url": "https://github.com/juandiprron/jdp2102-launcher/releases/download/manhunt-v1.0.0/6957f75c56-launcher_log.txt"
+  },
+  {
+   "path": "mods/appleskin-fabric-mc26.1.2-3.0.10.jar",
+   "sha1": "8100276373646b6740bf20be59e9d8ed7ba24579",
+   "url": "https://github.com/juandiprron/jdp2102-launcher/releases/download/manhunt-v1.0.0/8100276373-appleskin-fabric-mc26.1.2-3.0.10.jar"
+  },
+  {
+   "path": "mods/dynamic-fps-3.11.7+minecraft-26.1.0-fabric.jar",
+   "sha1": "2ed66a7f5cf81c8f4b17a551a1f7371ef99a45f7",
+   "url": "https://github.com/juandiprron/jdp2102-launcher/releases/download/manhunt-v1.0.0/2ed66a7f5c-dynamic-fps-3.11.7_minecraft-26.1.0-fabric.jar"
+  },
+  {
+   "path": "mods/enhancedgroups-fabric-1.7.1+26.1.2.jar",
+   "sha1": "dfac6e8835d7e09e4874bcae527bf54c33164197",
+   "url": "https://github.com/juandiprron/jdp2102-launcher/releases/download/manhunt-v1.0.0/dfac6e8835-enhancedgroups-fabric-1.7.1_26.1.2.jar"
+  },
+  {
+   "path": "mods/fabric-api-0.155.5+26.1.2.jar",
+   "sha1": "c4ff5bd0bd135074b5618cb3845f0f3c6e94bd86",
+   "url": "https://github.com/juandiprron/jdp2102-launcher/releases/download/manhunt-v1.0.0/c4ff5bd0bd-fabric-api-0.155.5_26.1.2.jar"
+  },
+  {
+   "path": "mods/fabric-carpet-26.1+v260402.jar",
+   "sha1": "f786a53c97e7caaa5b34c94309e79ed1201c0114",
+   "url": "https://github.com/juandiprron/jdp2102-launcher/releases/download/manhunt-v1.0.0/f786a53c97-fabric-carpet-26.1_v260402.jar"
+  },
+  {
+   "path": "mods/fabric-language-kotlin-1.14.4+kotlin.2.5.0.jar",
+   "sha1": "0f6486d270a42d8004139b593fee2367756a3b2b",
+   "url": "https://github.com/juandiprron/jdp2102-launcher/releases/download/manhunt-v1.0.0/0f6486d270-fabric-language-kotlin-1.14.4_kotlin.2.5.0.jar"
+  },
+  {
+   "path": "mods/fancymenu_fabric_3.11.2_MC_26.1.2.jar",
+   "sha1": "51bfb11f906d77fdf05f585b3c4e163081abc2fe",
+   "url": "https://github.com/juandiprron/jdp2102-launcher/releases/download/manhunt-v1.0.0/51bfb11f90-fancymenu_fabric_3.11.2_MC_26.1.2.jar"
+  },
+  {
+   "path": "mods/ferritecore-9.0.0-fabric.jar",
+   "sha1": "eac76ff0f3753422c61b2c44487d0d195d88d4bc",
+   "url": "https://github.com/juandiprron/jdp2102-launcher/releases/download/manhunt-v1.0.0/eac76ff0f3-ferritecore-9.0.0-fabric.jar"
+  },
+  {
+   "path": "mods/ImmediatelyFast-Fabric-1.15.4+26.1.jar",
+   "sha1": "87bbbd24853f863bcb08cf0424daeb3485797430",
+   "url": "https://github.com/juandiprron/jdp2102-launcher/releases/download/manhunt-v1.0.0/87bbbd2485-ImmediatelyFast-Fabric-1.15.4_26.1.jar"
+  },
+  {
+   "path": "mods/konkrete_fabric_1.10.2_MC_26.1.1.jar",
+   "sha1": "c5eede203cd4b84662e79e06f03e441c0ca0922b",
+   "url": "https://github.com/juandiprron/jdp2102-launcher/releases/download/manhunt-v1.0.0/c5eede203c-konkrete_fabric_1.10.2_MC_26.1.1.jar"
+  },
+  {
+   "path": "mods/lithium-fabric-0.24.7+mc26.1.2.jar",
+   "sha1": "7959f418969ee8bfe50c0f21f352ed08b382f133",
+   "url": "https://github.com/juandiprron/jdp2102-launcher/releases/download/manhunt-v1.0.0/7959f41896-lithium-fabric-0.24.7_mc26.1.2.jar"
+  },
+  {
+   "path": "mods/manhunt-1.0.0.jar",
+   "sha1": "525a95f2d1ecac61732c69eff51a6dd5ce5b789a",
+   "url": "https://github.com/juandiprron/jdp2102-launcher/releases/download/manhunt-v1.0.0/525a95f2d1-manhunt-1.0.0.jar"
+  },
+  {
+   "path": "mods/melody_fabric_1.0.16_MC_26.1.1.jar",
+   "sha1": "217859fbab6a2047a9c64a97d26aaadd34329148",
+   "url": "https://github.com/juandiprron/jdp2102-launcher/releases/download/manhunt-v1.0.0/217859fbab-melody_fabric_1.0.16_MC_26.1.1.jar"
+  },
+  {
+   "path": "mods/modmenu-18.0.2.jar",
+   "sha1": "8fa5f0c6e844f44bfd836197b680ee6ea0006bcd",
+   "url": "https://github.com/juandiprron/jdp2102-launcher/releases/download/manhunt-v1.0.0/8fa5f0c6e8-modmenu-18.0.2.jar"
+  },
+  {
+   "path": "mods/Multiverse-0.4.4+26.1.2.jar",
+   "sha1": "152a452dbc3f3c560c257e578778fa97c57d44ee",
+   "url": "https://github.com/juandiprron/jdp2102-launcher/releases/download/manhunt-v1.0.0/152a452dbc-Multiverse-0.4.4_26.1.2.jar"
+  },
+  {
+   "path": "mods/placeholder-api-3.0.0+26.1.jar",
+   "sha1": "c1ce548549ec4517b9393985cefc65389e6f36d8",
+   "url": "https://github.com/juandiprron/jdp2102-launcher/releases/download/manhunt-v1.0.0/c1ce548549-placeholder-api-3.0.0_26.1.jar"
+  },
+  {
+   "path": "mods/reeses-sodium-options-fabric-2.2.9+mc26.1.2.jar",
+   "sha1": "12bea062cb33a26b25d67661c5b8e3a0831ea633",
+   "url": "https://github.com/juandiprron/jdp2102-launcher/releases/download/manhunt-v1.0.0/12bea062cb-reeses-sodium-options-fabric-2.2.9_mc26.1.2.jar"
+  },
+  {
+   "path": "mods/skinlayers3d-fabric-1.12.0-mc26.1.jar",
+   "sha1": "495b4ede6f07e5a97eaf50ecd11fb4307bde53f1",
+   "url": "https://github.com/juandiprron/jdp2102-launcher/releases/download/manhunt-v1.0.0/495b4ede6f-skinlayers3d-fabric-1.12.0-mc26.1.jar"
+  },
+  {
+   "path": "mods/sodium-extra-fabric-0.9.6+mc26.1.2.jar",
+   "sha1": "82af0777e12830edc59c143fde720fb367c1fecb",
+   "url": "https://github.com/juandiprron/jdp2102-launcher/releases/download/manhunt-v1.0.0/82af0777e1-sodium-extra-fabric-0.9.6_mc26.1.2.jar"
+  },
+  {
+   "path": "mods/sodium-fabric-0.9.4+mc26.1.2.jar",
+   "sha1": "183ac335f5440958dbab52e1ffa7530abd846a66",
+   "url": "https://github.com/juandiprron/jdp2102-launcher/releases/download/manhunt-v1.0.0/183ac335f5-sodium-fabric-0.9.4_mc26.1.2.jar"
+  },
+  {
+   "path": "mods/sound-physics-remastered-fabric-1.5.5+26.1.2.jar",
+   "sha1": "d47b768db41773a5f9d495862b10a6b09cbd52bf",
+   "url": "https://github.com/juandiprron/jdp2102-launcher/releases/download/manhunt-v1.0.0/d47b768db4-sound-physics-remastered-fabric-1.5.5_26.1.2.jar"
+  },
+  {
+   "path": "mods/voicechat-fabric-2.6.22+26.1.2.jar",
+   "sha1": "6fc0c5a5e302828306019df148bdf157ea2007b4",
+   "url": "https://github.com/juandiprron/jdp2102-launcher/releases/download/manhunt-v1.0.0/6fc0c5a5e3-voicechat-fabric-2.6.22_26.1.2.jar"
+  },
+  {
+   "path": "mods/yet_another_config_lib_v3-3.9.12+26.1-fabric.jar",
+   "sha1": "a70a729ca776269211d5c3106d6721d0f629f8ed",
+   "url": "https://github.com/juandiprron/jdp2102-launcher/releases/download/manhunt-v1.0.0/a70a729ca7-yet_another_config_lib_v3-3.9.12_26.1-fabric.jar"
+  },
+  {
+   "path": "mods/zoomify-2.17.2+mc26.1.2-universal.jar",
+   "sha1": "c63fb824608e6404f634e8a087b3486ba09c135f",
+   "url": "https://github.com/juandiprron/jdp2102-launcher/releases/download/manhunt-v1.0.0/c63fb82460-zoomify-2.17.2_mc26.1.2-universal.jar"
+  },
+  {
+   "path": "screenshots/2026-12-14_22.04.41.png",
+   "sha1": "2817118de8e77de2067ff6bea2c55bd901e8a126",
+   "url": "https://github.com/juandiprron/jdp2102-launcher/releases/download/manhunt-v1.0.0/2817118de8-2026-12-14_22.04.41.png"
+  },
+  {
+   "path": "logs/telemetry/20261214-1.json.gz",
+   "sha1": "f7b8171b3c8b1c09e79730f0dabadb9b82dfeade",
+   "url": "https://github.com/juandiprron/jdp2102-launcher/releases/download/manhunt-v1.0.0/f7b8171b3c-20261214-1.json.gz"
+  },
+  {
+   "path": "logs/telemetry/20261214-2.json.gz",
+   "sha1": "bce22fe212b06e8045f05c4b8525434403f53a1e",
+   "url": "https://github.com/juandiprron/jdp2102-launcher/releases/download/manhunt-v1.0.0/bce22fe212-20261214-2.json.gz"
+  },
+  {
+   "path": "logs/telemetry/20261214-3.json.gz",
+   "sha1": "4ffa5cc138d9aa0c2a60489c548f9f00533d2986",
+   "url": "https://github.com/juandiprron/jdp2102-launcher/releases/download/manhunt-v1.0.0/4ffa5cc138-20261214-3.json.gz"
+  },
+  {
+   "path": "logs/telemetry/20261214-4.json.gz",
+   "sha1": "c8830ccf3a863e489ca37f4da572bad0e05d077b",
+   "url": "https://github.com/juandiprron/jdp2102-launcher/releases/download/manhunt-v1.0.0/c8830ccf3a-20261214-4.json.gz"
+  },
+  {
+   "path": "logs/telemetry/20261214-5.json.gz",
+   "sha1": "f9fc9a3dee93074688ca9d6d6689f9e6a7e34c16",
+   "url": "https://github.com/juandiprron/jdp2102-launcher/releases/download/manhunt-v1.0.0/f9fc9a3dee-20261214-5.json.gz"
+  },
+  {
+   "path": "logs/telemetry/20261214-6.json.gz",
+   "sha1": "dbb7450ec49a143c39418b62884c4afb3c4a996c",
+   "url": "https://github.com/juandiprron/jdp2102-launcher/releases/download/manhunt-v1.0.0/dbb7450ec4-20261214-6.json.gz"
+  },
+  {
+   "path": "logs/telemetry/20261214-7.json",
+   "sha1": "c78c780c1c5f246f10514ec3b40c14ac437c454c",
+   "url": "https://github.com/juandiprron/jdp2102-launcher/releases/download/manhunt-v1.0.0/c78c780c1c-20261214-7.json"
+  },
+  {
+   "path": "fancymenu_data/buddy/buddy_leveling_MGQ5NDZjOWUtODNlYy00MmVjLWIwYmItNzk1YTVkMDFmOWJkLTE3OTcyOTYyNjI5NjY.json",
+   "sha1": "d99d243ed7953eb0e48f478825807a4f505a4305",
+   "url": "https://github.com/juandiprron/jdp2102-launcher/releases/download/manhunt-v1.0.0/d99d243ed7-buddy_leveling_MGQ5NDZjOWUtODNlYy00MmVjLWIwYmItNzk1YTVkMDFmOWJkLTE3OTcyOTYyNjI5NjY.json"
+  },
+  {
+   "path": "fancymenu_data/buddy/buddy_leveling_Njk2ZDMzOTEtYjFmZi00MDkyLWFkMDQtZDkyYTBjYWFmNDRiLTE3OTcyOTY5MzkxOTY.json",
+   "sha1": "d99d243ed7953eb0e48f478825807a4f505a4305",
+   "url": "https://github.com/juandiprron/jdp2102-launcher/releases/download/manhunt-v1.0.0/d99d243ed7-buddy_leveling_Njk2ZDMzOTEtYjFmZi00MDkyLWFkMDQtZDkyYTBjYWFmNDRiLTE3OTcyOTY5MzkxOTY.json"
+  },
+  {
+   "path": "fancymenu_data/buddy/buddy_leveling_ZmFmNDQxY2MtODgxMS00YTFlLThlZDMtZmU0MmMxZjhlZWI3LTE3OTcyOTY4NzUwMzA.json",
+   "sha1": "d99d243ed7953eb0e48f478825807a4f505a4305",
+   "url": "https://github.com/juandiprron/jdp2102-launcher/releases/download/manhunt-v1.0.0/d99d243ed7-buddy_leveling_ZmFmNDQxY2MtODgxMS00YTFlLThlZDMtZmU0MmMxZjhlZWI3LTE3OTcyOTY4NzUwMzA.json"
+  },
+  {
+   "path": "fancymenu_data/buddy/buddy_save_MGQ5NDZjOWUtODNlYy00MmVjLWIwYmItNzk1YTVkMDFmOWJkLTE3OTcyOTYyNjI5NjY.json",
+   "sha1": "4ec33d9aeedc1fce83078c69653491c8dcee6ca3",
+   "url": "https://github.com/juandiprron/jdp2102-launcher/releases/download/manhunt-v1.0.0/4ec33d9aee-buddy_save_MGQ5NDZjOWUtODNlYy00MmVjLWIwYmItNzk1YTVkMDFmOWJkLTE3OTcyOTYyNjI5NjY.json"
+  },
+  {
+   "path": "fancymenu_data/buddy/buddy_save_Njk2ZDMzOTEtYjFmZi00MDkyLWFkMDQtZDkyYTBjYWFmNDRiLTE3OTcyOTY5MzkxOTY.json",
+   "sha1": "4ec33d9aeedc1fce83078c69653491c8dcee6ca3",
+   "url": "https://github.com/juandiprron/jdp2102-launcher/releases/download/manhunt-v1.0.0/4ec33d9aee-buddy_save_Njk2ZDMzOTEtYjFmZi00MDkyLWFkMDQtZDkyYTBjYWFmNDRiLTE3OTcyOTY5MzkxOTY.json"
+  },
+  {
+   "path": "fancymenu_data/buddy/buddy_save_ZmFmNDQxY2MtODgxMS00YTFlLThlZDMtZmU0MmMxZjhlZWI3LTE3OTcyOTY4NzUwMzA.json",
+   "sha1": "4ec33d9aeedc1fce83078c69653491c8dcee6ca3",
+   "url": "https://github.com/juandiprron/jdp2102-launcher/releases/download/manhunt-v1.0.0/4ec33d9aee-buddy_save_ZmFmNDQxY2MtODgxMS00YTFlLThlZDMtZmU0MmMxZjhlZWI3LTE3OTcyOTY4NzUwMzA.json"
+  },
+  {
+   "path": "config/carpet/default_carpet.conf",
+   "sha1": "0860e9a35352a53e7a23998d1f0dbaac18b5ca2e",
+   "url": "https://github.com/juandiprron/jdp2102-launcher/releases/download/manhunt-v1.0.0/0860e9a353-default_carpet.conf"
+  },
+  {
+   "path": "config/enhancedgroups/enhancedgroups.properties",
+   "sha1": "6d3c1799e8beaa816b22f5c41933f6c45531fe82",
+   "url": "https://github.com/juandiprron/jdp2102-launcher/releases/download/manhunt-v1.0.0/6d3c1799e8-enhancedgroups.properties"
+  },
+  {
+   "path": "config/fancymenu/customizablemenus.txt",
+   "sha1": "58320a6d0678a436a1759f611a31f00322eb39c1",
+   "url": "https://github.com/juandiprron/jdp2102-launcher/releases/download/manhunt-v1.0.0/58320a6d06-customizablemenus.txt"
+  },
+  {
+   "path": "config/fancymenu/custom_gui_screens.txt",
+   "sha1": "50b4602527a4e3cfea6016ec001f3b68ace1d65c",
+   "url": "https://github.com/juandiprron/jdp2102-launcher/releases/download/manhunt-v1.0.0/50b4602527-custom_gui_screens.txt"
+  },
+  {
+   "path": "config/fancymenu/legacy_checklist.txt",
+   "sha1": "f1569161a6ad24cc61b02dece317ea16e351ff1e",
+   "url": "https://github.com/juandiprron/jdp2102-launcher/releases/download/manhunt-v1.0.0/f1569161a6-legacy_checklist.txt"
+  },
+  {
+   "path": "config/fancymenu/options.txt",
+   "sha1": "ae423412f517c16f968741f32176e55c35b0b572",
+   "url": "https://github.com/juandiprron/jdp2102-launcher/releases/download/manhunt-v1.0.0/ae423412f5-options.txt"
+  },
+  {
+   "path": "config/fancymenu/user_variables.db",
+   "sha1": "b41f9d7688944b0d96eaa089a5a5bb74af28d258",
+   "url": "https://github.com/juandiprron/jdp2102-launcher/releases/download/manhunt-v1.0.0/b41f9d7688-user_variables.db"
+  },
+  {
+   "path": "config/sound_physics_remastered/occlusion.properties",
+   "sha1": "63e8843f243c38bc7aa44d99ce4f562991890350",
+   "url": "https://github.com/juandiprron/jdp2102-launcher/releases/download/manhunt-v1.0.0/63e8843f24-occlusion.properties"
+  },
+  {
+   "path": "config/sound_physics_remastered/reflectivity.properties",
+   "sha1": "95feb43eb67757038518212b08739cb39bb9763e",
+   "url": "https://github.com/juandiprron/jdp2102-launcher/releases/download/manhunt-v1.0.0/95feb43eb6-reflectivity.properties"
+  },
+  {
+   "path": "config/sound_physics_remastered/soundphysics.properties",
+   "sha1": "d28f5f62aebcbe96ce0ad333b8cb8298776d20f8",
+   "url": "https://github.com/juandiprron/jdp2102-launcher/releases/download/manhunt-v1.0.0/d28f5f62ae-soundphysics.properties"
+  },
+  {
+   "path": "config/sound_physics_remastered/sound_rates.properties",
+   "sha1": "a9410b3217d28f200ac506b635374b1756a685b8",
+   "url": "https://github.com/juandiprron/jdp2102-launcher/releases/download/manhunt-v1.0.0/a9410b3217-sound_rates.properties"
+  },
+  {
+   "path": "config/voicechat/category-volumes.properties",
+   "sha1": "c9f8fd05a81e609071657f5c4c27d5cd377c5b12",
+   "url": "https://github.com/juandiprron/jdp2102-launcher/releases/download/manhunt-v1.0.0/c9f8fd05a8-category-volumes.properties"
+  },
+  {
+   "path": "config/voicechat/player-volumes.properties",
+   "sha1": "c77eeb6fb16c2844e9bbcf19667d30c9401212d5",
+   "url": "https://github.com/juandiprron/jdp2102-launcher/releases/download/manhunt-v1.0.0/c77eeb6fb1-player-volumes.properties"
+  },
+  {
+   "path": "config/voicechat/translations.properties",
+   "sha1": "383e00e7dd0d5f00daa2ffcfd24c939d255dc7e3",
+   "url": "https://github.com/juandiprron/jdp2102-launcher/releases/download/manhunt-v1.0.0/383e00e7dd-translations.properties"
+  },
+  {
+   "path": "config/voicechat/username-cache.json",
+   "sha1": "bf21a9e8fbc5a3846fb05b4fa0859e0917b2202f",
+   "url": "https://github.com/juandiprron/jdp2102-launcher/releases/download/manhunt-v1.0.0/bf21a9e8fb-username-cache.json"
+  },
+  {
+   "path": "config/voicechat/voicechat-client.properties",
+   "sha1": "dad662771fa333914a97efa89a62aded82202aff",
+   "url": "https://github.com/juandiprron/jdp2102-launcher/releases/download/manhunt-v1.0.0/dad662771f-voicechat-client.properties"
+  },
+  {
+   "path": "config/voicechat/voicechat-server.properties",
+   "sha1": "677fa233ed72a919a75aba95ae7858f5cc596d90",
+   "url": "https://github.com/juandiprron/jdp2102-launcher/releases/download/manhunt-v1.0.0/677fa233ed-voicechat-server.properties"
+  },
+  {
+   "path": "config/fancymenu/assets/fondo.jpg",
+   "sha1": "6d5a6a48ab6b9c270341ae7cf5d17d35e5e6dbff",
+   "url": "https://github.com/juandiprron/jdp2102-launcher/releases/download/manhunt-v1.0.0/6d5a6a48ab-fondo.jpg"
+  },
+  {
+   "path": "config/fancymenu/assets/fondo.png",
+   "sha1": "5e4913909e57f48010b12e9816af83439f88919b",
+   "url": "https://github.com/juandiprron/jdp2102-launcher/releases/download/manhunt-v1.0.0/5e4913909e-fondo.png"
+  },
+  {
+   "path": "config/fancymenu/customization/join_multiplayer_screen_layout.txt",
+   "sha1": "1099b60190b2c3012699a72abec3ec76fd046a18",
+   "url": "https://github.com/juandiprron/jdp2102-launcher/releases/download/manhunt-v1.0.0/1099b60190-join_multiplayer_screen_layout.txt"
+  },
+  {
+   "path": "config/fancymenu/customization/title_screen_layout.txt",
+   "sha1": "14838dd84452159765eb496d43fc5446970a69ce",
+   "url": "https://github.com/juandiprron/jdp2102-launcher/releases/download/manhunt-v1.0.0/14838dd844-title_screen_layout.txt"
+  },
+  {
+   "path": "config/fancymenu/ui_themes/cherry_blossom.json",
+   "sha1": "9a453a566f041ddbc39e17918acdac90f6eaed38",
+   "url": "https://github.com/juandiprron/jdp2102-launcher/releases/download/manhunt-v1.0.0/9a453a566f-cherry_blossom.json"
+  },
+  {
+   "path": "config/fancymenu/ui_themes/cozy_campfire.json",
+   "sha1": "e7fbd4e11f3e969d20d7c713e61fa6d6cedd077e",
+   "url": "https://github.com/juandiprron/jdp2102-launcher/releases/download/manhunt-v1.0.0/e7fbd4e11f-cozy_campfire.json"
+  },
+  {
+   "path": "config/fancymenu/ui_themes/dark.json",
+   "sha1": "50cf262abee1419409064d3f3cb08771eff71318",
+   "url": "https://github.com/juandiprron/jdp2102-launcher/releases/download/manhunt-v1.0.0/50cf262abe-dark.json"
+  },
+  {
+   "path": "config/fancymenu/ui_themes/dark_high_contrast.json",
+   "sha1": "9583fa877b286337557aae3429f91d66682091b7",
+   "url": "https://github.com/juandiprron/jdp2102-launcher/releases/download/manhunt-v1.0.0/9583fa877b-dark_high_contrast.json"
+  },
+  {
+   "path": "config/fancymenu/ui_themes/light.json",
+   "sha1": "5b9e9bc9d4d683584c919bcdae3b75581ae42f60",
+   "url": "https://github.com/juandiprron/jdp2102-launcher/releases/download/manhunt-v1.0.0/5b9e9bc9d4-light.json"
+  },
+  {
+   "path": "config/fancymenu/ui_themes/light_high_contrast.json",
+   "sha1": "8a290f6e1a0bdf2be972878e1c134a0c31f4a069",
+   "url": "https://github.com/juandiprron/jdp2102-launcher/releases/download/manhunt-v1.0.0/8a290f6e1a-light_high_contrast.json"
+  },
+  {
+   "path": "config/fancymenu/ui_themes/pumpkin_soup.json",
+   "sha1": "39c96a61bdeb936b151e38d0050b70abb78e3620",
+   "url": "https://github.com/juandiprron/jdp2102-launcher/releases/download/manhunt-v1.0.0/39c96a61bd-pumpkin_soup.json"
+  },
+  {
+   "path": "config/fancymenu/ui_themes/purple_void.json",
+   "sha1": "9e38ca299adfe6ab2ad331c6adb80e26ff823da8",
+   "url": "https://github.com/juandiprron/jdp2102-launcher/releases/download/manhunt-v1.0.0/9e38ca299a-purple_void.json"
+  },
+  {
+   "path": "config/fancymenu/ui_themes/spooky_season.json",
+   "sha1": "9fa05d2794bdec26dee5224075c98bd7da9c1a0d",
+   "url": "https://github.com/juandiprron/jdp2102-launcher/releases/download/manhunt-v1.0.0/9fa05d2794-spooky_season.json"
+  },
+  {
+   "path": "config/fancymenu/layout_editor/widgets/element_layer_control.lewidget",
+   "sha1": "adc605cf794120522f34a402a4301baf4e59350d",
+   "url": "https://github.com/juandiprron/jdp2102-launcher/releases/download/manhunt-v1.0.0/adc605cf79-element_layer_control.lewidget"
+  },
+  {
+   "path": ".fabric/processedMods/admiral-0.4.10+26.1-9205c8b81f8616ee.jar",
+   "sha1": "123310030e97ce97a28cfc77a8e0292fcba4e3f7",
+   "url": "https://github.com/juandiprron/jdp2102-launcher/releases/download/manhunt-v1.0.0/123310030e-admiral-0.4.10_26.1-9205c8b81f8616ee.jar"
+  },
+  {
+   "path": ".fabric/processedMods/arcade-commands-0.9.0-beta.36-60a9abb0b2d5aaf0.jar",
+   "sha1": "19ec37a5cb3a769c7750f23f0e862ab0f96167f8",
+   "url": "https://github.com/juandiprron/jdp2102-launcher/releases/download/manhunt-v1.0.0/19ec37a5cb-arcade-commands-0.9.0-beta.36-60a9abb0b2d5aaf0.jar"
+  },
+  {
+   "path": ".fabric/processedMods/arcade-dimensions-0.9.0-beta.36-9d7dc2279cdc9e0c.jar",
+   "sha1": "910596ae26b56ed4ad7e25932b3f06892b3b4eb7",
+   "url": "https://github.com/juandiprron/jdp2102-launcher/releases/download/manhunt-v1.0.0/910596ae26-arcade-dimensions-0.9.0-beta.36-9d7dc2279cdc9e0c.jar"
+  },
+  {
+   "path": ".fabric/processedMods/arcade-event-registry-0.9.0-beta.36-16be718ed364683f.jar",
+   "sha1": "324539428d5b110bfc6cc281978cc65b6ace0177",
+   "url": "https://github.com/juandiprron/jdp2102-launcher/releases/download/manhunt-v1.0.0/324539428d-arcade-event-registry-0.9.0-beta.36-16be718ed364683f.jar"
+  },
+  {
+   "path": ".fabric/processedMods/arcade-events-server-0.9.0-beta.36-ebf2832390631b86.jar",
+   "sha1": "9205acbc8aa404ed60c57c612a9892351d46c57d",
+   "url": "https://github.com/juandiprron/jdp2102-launcher/releases/download/manhunt-v1.0.0/9205acbc8a-arcade-events-server-0.9.0-beta.36-ebf2832390631b86.jar"
+  },
+  {
+   "path": ".fabric/processedMods/arcade-extensions-0.9.0-beta.36-3b2aec5ef44d2ea2.jar",
+   "sha1": "20e380e44bae60fabe29233c600dbcc96e5ded64",
+   "url": "https://github.com/juandiprron/jdp2102-launcher/releases/download/manhunt-v1.0.0/20e380e44b-arcade-extensions-0.9.0-beta.36-3b2aec5ef44d2ea2.jar"
+  },
+  {
+   "path": ".fabric/processedMods/arcade-utils-0.9.0-beta.36-118dd1ed4c89eea.jar",
+   "sha1": "2b76ef9b985a1c0f7515ab6e5bab3e0e0dc8ec63",
+   "url": "https://github.com/juandiprron/jdp2102-launcher/releases/download/manhunt-v1.0.0/2b76ef9b98-arcade-utils-0.9.0-beta.36-118dd1ed4c89eea.jar"
+  },
+  {
+   "path": ".fabric/processedMods/com_twelvemonkeys_common_common-io-3.12.0-86b1ac244fa6455c.jar",
+   "sha1": "8407fa8b9dda5c2796e6eb7b2c26d979bbace94d",
+   "url": "https://github.com/juandiprron/jdp2102-launcher/releases/download/manhunt-v1.0.0/8407fa8b9d-com_twelvemonkeys_common_common-io-3.12.0-86b1ac244fa6455c.jar"
+  },
+  {
+   "path": ".fabric/processedMods/com_twelvemonkeys_common_common-lang-3.12.0-6be701ca605fcfc7.jar",
+   "sha1": "a39056f0bb31b8125c7cc743dd140a21afdbed9e",
+   "url": "https://github.com/juandiprron/jdp2102-launcher/releases/download/manhunt-v1.0.0/a39056f0bb-com_twelvemonkeys_common_common-lang-3.12.0-6be701ca605fcfc7.jar"
+  },
+  {
+   "path": ".fabric/processedMods/com_twelvemonkeys_common_common-mage-3.12.0-deb3b1501a6070e5.jar",
+   "sha1": "90cad0a90d17581fa064ae05f1060851ffa109ae",
+   "url": "https://github.com/juandiprron/jdp2102-launcher/releases/download/manhunt-v1.0.0/90cad0a90d-com_twelvemonkeys_common_common-mage-3.12.0-deb3b1501a6070e5.jar"
+  },
+  {
+   "path": ".fabric/processedMods/com_twelvemonkeys_imageio_imageiadata-3.12.0-d4e6b5ecedfe42c.jar",
+   "sha1": "8dab15a3950c7a38283162e657d1dbc48d76a0f0",
+   "url": "https://github.com/juandiprron/jdp2102-launcher/releases/download/manhunt-v1.0.0/8dab15a395-com_twelvemonkeys_imageio_imageiadata-3.12.0-d4e6b5ecedfe42c.jar"
+  },
+  {
+   "path": ".fabric/processedMods/com_twelvemonkeys_imageio_imageicore-3.12.0-3b260d8299c9b513.jar",
+   "sha1": "975f8ac59c197bc53027d541c9b4b39acc0f5a98",
+   "url": "https://github.com/juandiprron/jdp2102-launcher/releases/download/manhunt-v1.0.0/975f8ac59c-com_twelvemonkeys_imageio_imageicore-3.12.0-3b260d8299c9b513.jar"
+  },
+  {
+   "path": ".fabric/processedMods/com_twelvemonkeys_imageio_imageiwebp-3.12.0-16e1ec7310cf986c.jar",
+   "sha1": "13bf579b6052a8404c43c139824b514590f33656",
+   "url": "https://github.com/juandiprron/jdp2102-launcher/releases/download/manhunt-v1.0.0/13bf579b60-com_twelvemonkeys_imageio_imageiwebp-3.12.0-16e1ec7310cf986c.jar"
+  },
+  {
+   "path": ".fabric/processedMods/dynamic_fps_common-3.11.7-61e418f4f28d137a.jar",
+   "sha1": "26270ae53f9e8ee07279f47919a5f67a565f6081",
+   "url": "https://github.com/juandiprron/jdp2102-launcher/releases/download/manhunt-v1.0.0/26270ae53f-dynamic_fps_common-3.11.7-61e418f4f28d137a.jar"
+  },
+  {
+   "path": ".fabric/processedMods/essential-loader-1.3.3-653d14ac69fe66bd.jar",
+   "sha1": "e1d2d4f59f3f39b41e7224ba81cb5c868a1d9f04",
+   "url": "https://github.com/juandiprron/jdp2102-launcher/releases/download/manhunt-v1.0.0/e1d2d4f59f-essential-loader-1.3.3-653d14ac69fe66bd.jar"
+  },
+  {
+   "path": ".fabric/processedMods/fabric-api-base-2.0.3+ece063234c-7170855526725e7a.jar",
+   "sha1": "bdf802883d0f9c1034c436367ab2c7e04ce34ca6",
+   "url": "https://github.com/juandiprron/jdp2102-launcher/releases/download/manhunt-v1.0.0/bdf802883d-fabric-api-base-2.0.3_ece063234c-7170855526725e7a.jar"
+  },
+  {
+   "path": ".fabric/processedMods/fabric-api-base-2.0.3+ece0632359-1af9e6c9e072e716.jar",
+   "sha1": "ffda14d1edc646e10fbf8f9711fc9bf2a95f9eaa",
+   "url": "https://github.com/juandiprron/jdp2102-launcher/releases/download/manhunt-v1.0.0/ffda14d1ed-fabric-api-base-2.0.3_ece0632359-1af9e6c9e072e716.jar"
+  },
+  {
+   "path": ".fabric/processedMods/fabric-api-lookup-api-v1-2.0.12+d5a053b64c-11931c803ba7caf5.jar",
+   "sha1": "9d899b4f811936369c0c7a5139fd15746d2f3032",
+   "url": "https://github.com/juandiprron/jdp2102-launcher/releases/download/manhunt-v1.0.0/9d899b4f81-fabric-api-lookup-api-v1-2.0.12_d5a053b64c-11931c803ba7caf5.jar"
+  },
+  {
+   "path": ".fabric/processedMods/fabric-biome-api-v1-18.0.5+2fa62b4e4c-91a113d6e1a8d752.jar",
+   "sha1": "0bdf3f76674b627857efb3d4cd6053e2e50b595d",
+   "url": "https://github.com/juandiprron/jdp2102-launcher/releases/download/manhunt-v1.0.0/0bdf3f7667-fabric-biome-api-v1-18.0.5_2fa62b4e4c-91a113d6e1a8d752.jar"
+  },
+  {
+   "path": ".fabric/processedMods/fabric-block-api-v1-3.0.2+ec56b6014c-8e4f408cac5274d0.jar",
+   "sha1": "f5f91f5b317b7acd3014677dd909b55ebc4097b2",
+   "url": "https://github.com/juandiprron/jdp2102-launcher/releases/download/manhunt-v1.0.0/f5f91f5b31-fabric-block-api-v1-3.0.2_ec56b6014c-8e4f408cac5274d0.jar"
+  },
+  {
+   "path": ".fabric/processedMods/fabric-block-getter-api-v2-2.0.6+ec56b6014c-596ad36b1584b020.jar",
+   "sha1": "0447cbf8ae91af9d1ab21ebd99e5e37642e485bc",
+   "url": "https://github.com/juandiprron/jdp2102-launcher/releases/download/manhunt-v1.0.0/0447cbf8ae-fabric-block-getter-api-v2-2.0.6_ec56b6014c-596ad36b1584b020.jar"
+  },
+  {
+   "path": ".fabric/processedMods/fabric-command-api-v2-3.0.5+e2bdee784c-26cb70deb6c9ab60.jar",
+   "sha1": "7495d97fab0fdcb85320343547b8616f5f77d61b",
+   "url": "https://github.com/juandiprron/jdp2102-launcher/releases/download/manhunt-v1.0.0/7495d97fab-fabric-command-api-v2-3.0.5_e2bdee784c-26cb70deb6c9ab60.jar"
+  },
+  {
+   "path": ".fabric/processedMods/fabric-command-api-v2-3.0.5+e2bdee7859-817be475a3523153.jar",
+   "sha1": "8d591dc9f1ef6d7fc3e00531415c42edecaf7bae",
+   "url": "https://github.com/juandiprron/jdp2102-launcher/releases/download/manhunt-v1.0.0/8d591dc9f1-fabric-command-api-v2-3.0.5_e2bdee7859-817be475a3523153.jar"
+  },
+  {
+   "path": ".fabric/processedMods/fabric-content-registries-v0-11.+af8a297c4c-15f641706fabb057.jar",
+   "sha1": "e6c4e9678ea9c5558b1068854e50d50536106131",
+   "url": "https://github.com/juandiprron/jdp2102-launcher/releases/download/manhunt-v1.0.0/e6c4e9678e-fabric-content-registries-v0-11._af8a297c4c-15f641706fabb057.jar"
+  },
+  {
+   "path": ".fabric/processedMods/fabric-convention-tags-v2-4.6.2+4f11f7994c-3a6f22fb7969575f.jar",
+   "sha1": "8ef69feffc66d725cbd6e0861e4fdcd5d733f433",
+   "url": "https://github.com/juandiprron/jdp2102-launcher/releases/download/manhunt-v1.0.0/8ef69feffc-fabric-convention-tags-v2-4.6.2_4f11f7994c-3a6f22fb7969575f.jar"
+  },
+  {
+   "path": ".fabric/processedMods/fabric-crash-report-info-v1-1.0.+9f78a5a84c-589ea3e139733e37.jar",
+   "sha1": "8af0277ba9afc03c6882490db447d40d55ebcedb",
+   "url": "https://github.com/juandiprron/jdp2102-launcher/releases/download/manhunt-v1.0.0/8af0277ba9-fabric-crash-report-info-v1-1.0._9f78a5a84c-589ea3e139733e37.jar"
+  },
+  {
+   "path": ".fabric/processedMods/fabric-creative-tab-api-v1-5.0.1+a981f2874c-e0f6ea4dc1c29aef.jar",
+   "sha1": "1dde4002f3be2b01c6b5d1b35daca87989c83d8a",
+   "url": "https://github.com/juandiprron/jdp2102-launcher/releases/download/manhunt-v1.0.0/1dde4002f3-fabric-creative-tab-api-v1-5.0.1_a981f2874c-e0f6ea4dc1c29aef.jar"
+  },
+  {
+   "path": ".fabric/processedMods/fabric-data-attachment-api-v1-2.+44a0bd1d4c-505e1f14b84fb8ab.jar",
+   "sha1": "ad2675c413b1212a91ba445dc1f640e5f810cb27",
+   "url": "https://github.com/juandiprron/jdp2102-launcher/releases/download/manhunt-v1.0.0/ad2675c413-fabric-data-attachment-api-v1-2._44a0bd1d4c-505e1f14b84fb8ab.jar"
+  },
+  {
+   "path": ".fabric/processedMods/fabric-data-generation-api-v1-24+cda368334c-e2fd8da16f73538b.jar",
+   "sha1": "08d3bd652b8af96eaad99af1c4e122544a6138cd",
+   "url": "https://github.com/juandiprron/jdp2102-launcher/releases/download/manhunt-v1.0.0/08d3bd652b-fabric-data-generation-api-v1-24_cda368334c-e2fd8da16f73538b.jar"
+  },
+  {
+   "path": ".fabric/processedMods/fabric-debug-api-v1-1.0.1+c792624d4c-efc19e054afe31e2.jar",
+   "sha1": "2b795256d13189cb0b7cfc00b89d344e27d31861",
+   "url": "https://github.com/juandiprron/jdp2102-launcher/releases/download/manhunt-v1.0.0/2b795256d1-fabric-debug-api-v1-1.0.1_c792624d4c-efc19e054afe31e2.jar"
+  },
+  {
+   "path": ".fabric/processedMods/fabric-dimensions-v1-5.1.7+ad343a8d4c-309502a012d22ab8.jar",
+   "sha1": "67a70882c214e9c764e932dc80a377e8527be630",
+   "url": "https://github.com/juandiprron/jdp2102-launcher/releases/download/manhunt-v1.0.0/67a70882c2-fabric-dimensions-v1-5.1.7_ad343a8d4c-309502a012d22ab8.jar"
+  },
+  {
+   "path": ".fabric/processedMods/fabric-entity-events-v1-5.0.2+e2bdee784c-8923e8bf92c6fc2f.jar",
+   "sha1": "3f15c7b85c55f03b5d5fa89a48a0eb1dc6461465",
+   "url": "https://github.com/juandiprron/jdp2102-launcher/releases/download/manhunt-v1.0.0/3f15c7b85c-fabric-entity-events-v1-5.0.2_e2bdee784c-8923e8bf92c6fc2f.jar"
+  },
+  {
+   "path": ".fabric/processedMods/fabric-events-interaction-v0-5.24+07b380be4c-41db0222e299dfe.jar",
+   "sha1": "6ee4c6c7c6172ae7bfb0a741f16443b67394c929",
+   "url": "https://github.com/juandiprron/jdp2102-launcher/releases/download/manhunt-v1.0.0/6ee4c6c7c6-fabric-events-interaction-v0-5.24_07b380be4c-41db0222e299dfe.jar"
+  },
+  {
+   "path": ".fabric/processedMods/fabric-game-rule-api-v1-4.0.5+d871b99e4c-6961cdd484ed156c.jar",
+   "sha1": "ceaaeb4847416338428ec16f77d809d1ea178705",
+   "url": "https://github.com/juandiprron/jdp2102-launcher/releases/download/manhunt-v1.0.0/ceaaeb4847-fabric-game-rule-api-v1-4.0.5_d871b99e4c-6961cdd484ed156c.jar"
+  },
+  {
+   "path": ".fabric/processedMods/fabric-item-api-v1-14.3.1+6d1aaa724c-812ae5262a9a4931.jar",
+   "sha1": "31e6e874f59650c7e4e7af0fade5439cef44ea87",
+   "url": "https://github.com/juandiprron/jdp2102-launcher/releases/download/manhunt-v1.0.0/31e6e874f5-fabric-item-api-v1-14.3.1_6d1aaa724c-812ae5262a9a4931.jar"
+  },
+  {
+   "path": ".fabric/processedMods/fabric-key-mapping-api-v1-2.0.4+e2bdee784c-c9bb5770132dbde6.jar",
+   "sha1": "0566d97b740bd91cd506a8a9711e59adf6a3c95c",
+   "url": "https://github.com/juandiprron/jdp2102-launcher/releases/download/manhunt-v1.0.0/0566d97b74-fabric-key-mapping-api-v1-2.0.4_e2bdee784c-c9bb5770132dbde6.jar"
+  },
+  {
+   "path": ".fabric/processedMods/fabric-lifecycle-events-v1-4.1.1+df84eb3d4c-b8fdccff7e81647d.jar",
+   "sha1": "304454bcd1390fc2b3e4c4dee98a9e869f25aef3",
+   "url": "https://github.com/juandiprron/jdp2102-launcher/releases/download/manhunt-v1.0.0/304454bcd1-fabric-lifecycle-events-v1-4.1.1_df84eb3d4c-b8fdccff7e81647d.jar"
+  },
+  {
+   "path": ".fabric/processedMods/fabric-loot-api-v3-3.0.13+00a1fba64c-6063653367e372ff.jar",
+   "sha1": "e2847cf76578274617d6ce1b93b8c51bc17fa2bb",
+   "url": "https://github.com/juandiprron/jdp2102-launcher/releases/download/manhunt-v1.0.0/e2847cf765-fabric-loot-api-v3-3.0.13_00a1fba64c-6063653367e372ff.jar"
+  },
+  {
+   "path": ".fabric/processedMods/fabric-menu-api-v1-2.0.16+d871b99e4c-714b2763e14c008d.jar",
+   "sha1": "e674b784f2c898a48108c1a08c4c96da65e95ae3",
+   "url": "https://github.com/juandiprron/jdp2102-launcher/releases/download/manhunt-v1.0.0/e674b784f2-fabric-menu-api-v1-2.0.16_d871b99e4c-714b2763e14c008d.jar"
+  },
+  {
+   "path": ".fabric/processedMods/fabric-message-api-v1-7.0.5+dae8ce3e4c-e5f11baf5db7231b.jar",
+   "sha1": "020916031964979215b195251be25965556578e0",
+   "url": "https://github.com/juandiprron/jdp2102-launcher/releases/download/manhunt-v1.0.0/0209160319-fabric-message-api-v1-7.0.5_dae8ce3e4c-e5f11baf5db7231b.jar"
+  },
+  {
+   "path": ".fabric/processedMods/fabric-model-loading-api-v1-8.0.+c80601bb4c-b4d043e61276d042.jar",
+   "sha1": "4d68b8d5244a76091ab86497505de8c159a60ead",
+   "url": "https://github.com/juandiprron/jdp2102-launcher/releases/download/manhunt-v1.0.0/4d68b8d524-fabric-model-loading-api-v1-8.0._c80601bb4c-b4d043e61276d042.jar"
+  },
+  {
+   "path": ".fabric/processedMods/fabric-networking-api-v1-6.3.3+446f5fd94c-c6518ae6148e8377.jar",
+   "sha1": "9a01f7dd6ff9e8db79035edb18f091b233501762",
+   "url": "https://github.com/juandiprron/jdp2102-launcher/releases/download/manhunt-v1.0.0/9a01f7dd6f-fabric-networking-api-v1-6.3.3_446f5fd94c-c6518ae6148e8377.jar"
+  },
+  {
+   "path": ".fabric/processedMods/fabric-object-builder-api-v1-23.+abb459f14c-82eb9eb749b08b02.jar",
+   "sha1": "23b20e6fa3e690196491af7ead24ba35636007d1",
+   "url": "https://github.com/juandiprron/jdp2102-launcher/releases/download/manhunt-v1.0.0/23b20e6fa3-fabric-object-builder-api-v1-23._abb459f14c-82eb9eb749b08b02.jar"
+  },
+  {
+   "path": ".fabric/processedMods/fabric-particles-v1-5.0.17+b61fef434c-7d3a2dc22923a9c0.jar",
+   "sha1": "5bfa7ac19ed77deb896c221d83e8174c939e90f6",
+   "url": "https://github.com/juandiprron/jdp2102-launcher/releases/download/manhunt-v1.0.0/5bfa7ac19e-fabric-particles-v1-5.0.17_b61fef434c-7d3a2dc22923a9c0.jar"
+  },
+  {
+   "path": ".fabric/processedMods/fabric-permission-api-v1-1.0.4+25ffbac14c-3c843fc2c22324a6.jar",
+   "sha1": "fd4deb69e919cc08342c71f89ce891fcaba6856e",
+   "url": "https://github.com/juandiprron/jdp2102-launcher/releases/download/manhunt-v1.0.0/fd4deb69e9-fabric-permission-api-v1-1.0.4_25ffbac14c-3c843fc2c22324a6.jar"
+  },
+  {
+   "path": ".fabric/processedMods/fabric-permissions-api-v0-0.7.0-a3f5e4a9ae61994e.jar",
+   "sha1": "8c536967c417676af59b4574fc079444a19c87fd",
+   "url": "https://github.com/juandiprron/jdp2102-launcher/releases/download/manhunt-v1.0.0/8c536967c4-fabric-permissions-api-v0-0.7.0-a3f5e4a9ae61994e.jar"
+  },
+  {
+   "path": ".fabric/processedMods/fabric-recipe-api-v1-9.0.18+be4b75ae4c-cf0fa483cff099b2.jar",
+   "sha1": "3d985436e47136bed2b5ea35e37beced61802549",
+   "url": "https://github.com/juandiprron/jdp2102-launcher/releases/download/manhunt-v1.0.0/3d985436e4-fabric-recipe-api-v1-9.0.18_be4b75ae4c-cf0fa483cff099b2.jar"
+  },
+  {
+   "path": ".fabric/processedMods/fabric-registry-sync-v0-7.1.2+2fa62b4e4c-880178a518e65364.jar",
+   "sha1": "65c7e149f69da7e6675ca14d15eea50463656b39",
+   "url": "https://github.com/juandiprron/jdp2102-launcher/releases/download/manhunt-v1.0.0/65c7e149f6-fabric-registry-sync-v0-7.1.2_2fa62b4e4c-880178a518e65364.jar"
+  },
+  {
+   "path": ".fabric/processedMods/fabric-renderer-api-v1-13.0.8+c80601bb4c-58dfd799813a3c50.jar",
+   "sha1": "90d22f441e07d2bbc5feac2ecb59ec8246480647",
+   "url": "https://github.com/juandiprron/jdp2102-launcher/releases/download/manhunt-v1.0.0/90d22f441e-fabric-renderer-api-v1-13.0.8_c80601bb4c-58dfd799813a3c50.jar"
+  },
+  {
+   "path": ".fabric/processedMods/fabric-renderer-indigo-8.1.5+1403e82c4c-2087092233c0ba6.jar",
+   "sha1": "5ff9326cbf1ba80b3f7f70da4fc6f4bc3afbfdfa",
+   "url": "https://github.com/juandiprron/jdp2102-launcher/releases/download/manhunt-v1.0.0/5ff9326cbf-fabric-renderer-indigo-8.1.5_1403e82c4c-2087092233c0ba6.jar"
+  },
+  {
+   "path": ".fabric/processedMods/fabric-rendering-fluids-v1-6.0.1+d871b99e4c-ee60af51a030ad.jar",
+   "sha1": "4fe8532d43bf5265570aa31091ae246e3b7b1c71",
+   "url": "https://github.com/juandiprron/jdp2102-launcher/releases/download/manhunt-v1.0.0/4fe8532d43-fabric-rendering-fluids-v1-6.0.1_d871b99e4c-ee60af51a030ad.jar"
+  },
+  {
+   "path": ".fabric/processedMods/fabric-rendering-v1-23.3.1+e9207d814c-7ffc8183142def26.jar",
+   "sha1": "ee9cb9d8e0e3477c63c8f3d84221d9f33c163f7c",
+   "url": "https://github.com/juandiprron/jdp2102-launcher/releases/download/manhunt-v1.0.0/ee9cb9d8e0-fabric-rendering-v1-23.3.1_e9207d814c-7ffc8183142def26.jar"
+  },
+  {
+   "path": ".fabric/processedMods/fabric-resource-conditions-api-v+83dd0ba34c-5d1b45c85b372054.jar",
+   "sha1": "9805a98e0e54521c415de025d938dd8b78bc6874",
+   "url": "https://github.com/juandiprron/jdp2102-launcher/releases/download/manhunt-v1.0.0/9805a98e0e-fabric-resource-conditions-api-v_83dd0ba34c-5d1b45c85b372054.jar"
+  },
+  {
+   "path": ".fabric/processedMods/fabric-resource-loader-v0-3.3.18+4fc5413f4c-2c74b1aaec478a3c.jar",
+   "sha1": "7e1c160677aa177d9aae3bc9c76572fcec0da4c2",
+   "url": "https://github.com/juandiprron/jdp2102-launcher/releases/download/manhunt-v1.0.0/7e1c160677-fabric-resource-loader-v0-3.3.18_4fc5413f4c-2c74b1aaec478a3c.jar"
+  },
+  {
+   "path": ".fabric/processedMods/fabric-resource-loader-v1-2.0.11+4ddce2424c-b9c54da4ad1de60b.jar",
+   "sha1": "e2c7084c289a8b0409df4821cd535f6620853526",
+   "url": "https://github.com/juandiprron/jdp2102-launcher/releases/download/manhunt-v1.0.0/e2c7084c28-fabric-resource-loader-v1-2.0.11_4ddce2424c-b9c54da4ad1de60b.jar"
+  },
+  {
+   "path": ".fabric/processedMods/fabric-screen-api-v1-5.1.0+981dd9b24c-84d5b87327ff890e.jar",
+   "sha1": "01d897f3e9d37f1f83fef46bbb973b3cb0404dc3",
+   "url": "https://github.com/juandiprron/jdp2102-launcher/releases/download/manhunt-v1.0.0/01d897f3e9-fabric-screen-api-v1-5.1.0_981dd9b24c-84d5b87327ff890e.jar"
+  },
+  {
+   "path": ".fabric/processedMods/fabric-serialization-api-v1-2.0.+11a26f314c-a2fd2b7a702c2efe.jar",
+   "sha1": "55fc25d96a2a848b93a02f48220dff0181ec3056",
+   "url": "https://github.com/juandiprron/jdp2102-launcher/releases/download/manhunt-v1.0.0/55fc25d96a-fabric-serialization-api-v1-2.0._11a26f314c-a2fd2b7a702c2efe.jar"
+  },
+  {
+   "path": ".fabric/processedMods/fabric-sound-api-v1-2.0.4+11a26f314c-ae88b02a354eab70.jar",
+   "sha1": "b183b23d7202a140940b6f8072642b25bc342f71",
+   "url": "https://github.com/juandiprron/jdp2102-launcher/releases/download/manhunt-v1.0.0/b183b23d72-fabric-sound-api-v1-2.0.4_11a26f314c-ae88b02a354eab70.jar"
+  },
+  {
+   "path": ".fabric/processedMods/fabric-tag-api-v1-2.1.2+371cf5db4c-e718502597237c64.jar",
+   "sha1": "fa154084feb517c82f102c717776056c2f61b367",
+   "url": "https://github.com/juandiprron/jdp2102-launcher/releases/download/manhunt-v1.0.0/fa154084fe-fabric-tag-api-v1-2.1.2_371cf5db4c-e718502597237c64.jar"
+  },
+  {
+   "path": ".fabric/processedMods/fabric-transfer-api-v1-8.0.6+357ea7334c-f5f7452cd21cd572.jar",
+   "sha1": "da7f8dcee670f94f7a8aa131bf6fb6c1a7049b22",
+   "url": "https://github.com/juandiprron/jdp2102-launcher/releases/download/manhunt-v1.0.0/da7f8dcee6-fabric-transfer-api-v1-8.0.6_357ea7334c-f5f7452cd21cd572.jar"
+  },
+  {
+   "path": ".fabric/processedMods/fabric-transitive-access-widener+3ff549fb4c-818ce7c12b988ad2.jar",
+   "sha1": "67c48f083ecce18858142e98faa4708e9619432a",
+   "url": "https://github.com/juandiprron/jdp2102-launcher/releases/download/manhunt-v1.0.0/67c48f083e-fabric-transitive-access-widener_3ff549fb4c-818ce7c12b988ad2.jar"
+  },
+  {
+   "path": ".fabric/processedMods/me_flashyreese_mods_greenlight-a.1.0+mc26.2-7ca38c92b62ef260.jar",
+   "sha1": "d4e4a1df307716c035783c8461993f243fd4a3b8",
+   "url": "https://github.com/juandiprron/jdp2102-launcher/releases/download/manhunt-v1.0.0/d4e4a1df30-me_flashyreese_mods_greenlight-a.1.0_mc26.2-7ca38c92b62ef260.jar"
+  },
+  {
+   "path": ".fabric/processedMods/mixinextras-0.5.5-cd81fe35163f5828.jar",
+   "sha1": "d1055b99c0ab08a8403fe2da3d79ca28e6340a76",
+   "url": "https://github.com/juandiprron/jdp2102-launcher/releases/download/manhunt-v1.0.0/d1055b99c0-mixinextras-0.5.5-cd81fe35163f5828.jar"
+  },
+  {
+   "path": ".fabric/processedMods/net_lenni0451_reflect-1.6.2-5aedc814774d9589.jar",
+   "sha1": "f6625ab7c2028317253b47c521326e0c6d2e3ffe",
+   "url": "https://github.com/juandiprron/jdp2102-launcher/releases/download/manhunt-v1.0.0/f6625ab7c2-net_lenni0451_reflect-1.6.2-5aedc814774d9589.jar"
+  },
+  {
+   "path": ".fabric/processedMods/net_lostluma_battery-2.1.0-4b6b4d294938878.jar",
+   "sha1": "6472d85cca02c67c024d493b19ff4cf5341ea429",
+   "url": "https://github.com/juandiprron/jdp2102-launcher/releases/download/manhunt-v1.0.0/6472d85cca-net_lostluma_battery-2.1.0-4b6b4d294938878.jar"
+  },
+  {
+   "path": ".fabric/processedMods/net_objecthunter_exp4j-0.4.8-a5046cf87055f5b0.jar",
+   "sha1": "d04be72d3b438affb4b53a6574de6d4d8659b785",
+   "url": "https://github.com/juandiprron/jdp2102-launcher/releases/download/manhunt-v1.0.0/d04be72d3b-net_objecthunter_exp4j-0.4.8-a5046cf87055f5b0.jar"
+  },
+  {
+   "path": ".fabric/processedMods/org_jetbrains_kotlinx_atomicfu-jvm-0.33.0-e348aaa397d08812.jar",
+   "sha1": "b49494ba1a8cda42e9eaaadb748e08c8c174d8f2",
+   "url": "https://github.com/juandiprron/jdp2102-launcher/releases/download/manhunt-v1.0.0/b49494ba1a-org_jetbrains_kotlinx_atomicfu-jvm-0.33.0-e348aaa397d08812.jar"
+  },
+  {
+   "path": ".fabric/processedMods/org_jetbrains_kotlinx_kotlinx-co-jvm-1.11.0-e44c0f0f4a5439d9.jar",
+   "sha1": "576435b43819be284202963a5afe5e34208338e8",
+   "url": "https://github.com/juandiprron/jdp2102-launcher/releases/download/manhunt-v1.0.0/576435b438-org_jetbrains_kotlinx_kotlinx-co-jvm-1.11.0-e44c0f0f4a5439d9.jar"
+  },
+  {
+   "path": ".fabric/processedMods/org_jetbrains_kotlinx_kotlinx-cojdk8-1.11.0-d32d9ed9e92938cf.jar",
+   "sha1": "8f394ef8c96ae12cddd2812e0fef4a4b4ad5ed57",
+   "url": "https://github.com/juandiprron/jdp2102-launcher/releases/download/manhunt-v1.0.0/8f394ef8c9-org_jetbrains_kotlinx_kotlinx-cojdk8-1.11.0-d32d9ed9e92938cf.jar"
+  },
+  {
+   "path": ".fabric/processedMods/org_jetbrains_kotlinx_kotlinx-dae-jvm-0.8.0-29674e5d8fb61b6d.jar",
+   "sha1": "911d057b281c6a7cd2008266e1eb60b0af3e40fc",
+   "url": "https://github.com/juandiprron/jdp2102-launcher/releases/download/manhunt-v1.0.0/911d057b28-org_jetbrains_kotlinx_kotlinx-dae-jvm-0.8.0-29674e5d8fb61b6d.jar"
+  },
+  {
+   "path": ".fabric/processedMods/org_jetbrains_kotlinx_kotlinx-ioe-jvm-0.9.3-4be85f072ff24df0.jar",
+   "sha1": "3ea254b8159aa0f38b6228ef8fae96c87b600b55",
+   "url": "https://github.com/juandiprron/jdp2102-launcher/releases/download/manhunt-v1.0.0/3ea254b815-org_jetbrains_kotlinx_kotlinx-ioe-jvm-0.9.3-4be85f072ff24df0.jar"
+  },
+  {
+   "path": ".fabric/processedMods/org_jetbrains_kotlinx_kotlinx-iog-jvm-0.9.3-e653a7f99cfa711b.jar",
+   "sha1": "680b65cfc05ded4dd813ad34a23b4de63c5e6204",
+   "url": "https://github.com/juandiprron/jdp2102-launcher/releases/download/manhunt-v1.0.0/680b65cfc0-org_jetbrains_kotlinx_kotlinx-iog-jvm-0.9.3-e653a7f99cfa711b.jar"
+  },
+  {
+   "path": ".fabric/processedMods/org_jetbrains_kotlinx_kotlinx-se-jvm-1.13.0-353fe07dd848c59d.jar",
+   "sha1": "61f2f76f5f1af00e39c0ebd010cc73aaf4721840",
+   "url": "https://github.com/juandiprron/jdp2102-launcher/releases/download/manhunt-v1.0.0/61f2f76f5f-org_jetbrains_kotlinx_kotlinx-se-jvm-1.13.0-353fe07dd848c59d.jar"
+  },
+  {
+   "path": ".fabric/processedMods/org_jetbrains_kotlinx_kotlinx-se-jvm-1.13.0-3914364ee820220e.jar",
+   "sha1": "c5db5e9ab780cd8d5d7085cef93fa1b606663397",
+   "url": "https://github.com/juandiprron/jdp2102-launcher/releases/download/manhunt-v1.0.0/c5db5e9ab7-org_jetbrains_kotlinx_kotlinx-se-jvm-1.13.0-3914364ee820220e.jar"
+  },
+  {
+   "path": ".fabric/processedMods/org_jetbrains_kotlinx_kotlinx-se-jvm-1.13.0-5abc54496b946c59.jar",
+   "sha1": "a08d1c0d1151df3b507760c1620854cbf8225855",
+   "url": "https://github.com/juandiprron/jdp2102-launcher/releases/download/manhunt-v1.0.0/a08d1c0d11-org_jetbrains_kotlinx_kotlinx-se-jvm-1.13.0-5abc54496b946c59.jar"
+  },
+  {
+   "path": ".fabric/processedMods/org_jetbrains_kotlin_kotlin-reflect-2.5.0-446691aa3397e398.jar",
+   "sha1": "adc480809968c781e516423280fe5edbe5cdcbca",
+   "url": "https://github.com/juandiprron/jdp2102-launcher/releases/download/manhunt-v1.0.0/adc4808099-org_jetbrains_kotlin_kotlin-reflect-2.5.0-446691aa3397e398.jar"
+  },
+  {
+   "path": ".fabric/processedMods/org_jetbrains_kotlin_kotlin-stdl-jdk7-2.5.0-720968710738e38a.jar",
+   "sha1": "1572d4cfc08c9b3a9dadf9b29bee086aa9faacb5",
+   "url": "https://github.com/juandiprron/jdp2102-launcher/releases/download/manhunt-v1.0.0/1572d4cfc0-org_jetbrains_kotlin_kotlin-stdl-jdk7-2.5.0-720968710738e38a.jar"
+  },
+  {
+   "path": ".fabric/processedMods/org_jetbrains_kotlin_kotlin-stdl-jdk8-2.5.0-b4177d2e19cb9839.jar",
+   "sha1": "214bd9ec56bd633ec90e0eab5df1af4b81805135",
+   "url": "https://github.com/juandiprron/jdp2102-launcher/releases/download/manhunt-v1.0.0/214bd9ec56-org_jetbrains_kotlin_kotlin-stdl-jdk8-2.5.0-b4177d2e19cb9839.jar"
+  },
+  {
+   "path": ".fabric/processedMods/org_jetbrains_kotlin_kotlin-stdlib-2.5.0-1a6f9c4ee8f477e0.jar",
+   "sha1": "c5fea1c54a028e4c6ef0d6b61ec1f9bbe8f5e9f8",
+   "url": "https://github.com/juandiprron/jdp2102-launcher/releases/download/manhunt-v1.0.0/c5fea1c54a-org_jetbrains_kotlin_kotlin-stdlib-2.5.0-1a6f9c4ee8f477e0.jar"
+  },
+  {
+   "path": ".fabric/processedMods/org_quiltmc_parsers_gson-0.2.1-dca73e94c7c97f1f.jar",
+   "sha1": "02b8ce66d1b4f6456298d2edf311f9c873bd07ef",
+   "url": "https://github.com/juandiprron/jdp2102-launcher/releases/download/manhunt-v1.0.0/02b8ce66d1-org_quiltmc_parsers_gson-0.2.1-dca73e94c7c97f1f.jar"
+  },
+  {
+   "path": ".fabric/processedMods/org_quiltmc_parsers_json-0.2.1-f4450bb516755a53.jar",
+   "sha1": "541d707b4a69033b73797cc100d0c7eede91d055",
+   "url": "https://github.com/juandiprron/jdp2102-launcher/releases/download/manhunt-v1.0.0/541d707b4a-org_quiltmc_parsers_json-0.2.1-f4450bb516755a53.jar"
+  },
+  {
+   "path": ".fabric/processedMods/transition-1.0.29-ce0a08fa913a75f4.jar",
+   "sha1": "7f9ebe30cc001930ae3f60db5c77e203b65cde0d",
+   "url": "https://github.com/juandiprron/jdp2102-launcher/releases/download/manhunt-v1.0.0/7f9ebe30cc-transition-1.0.29-ce0a08fa913a75f4.jar"
+  },
+  {
+   "path": ".fabric/processedMods/trender-1.0.18-6924b8245b51e06a.jar",
+   "sha1": "c408c6031fb3ac82137eb961eceae8c8aaf6020f",
+   "url": "https://github.com/juandiprron/jdp2102-launcher/releases/download/manhunt-v1.0.0/c408c6031f-trender-1.0.18-6924b8245b51e06a.jar"
+  },
+  {
+   "path": ".fabric/processedMods/voicechat_api-2.6.20-a75144d119029c80.jar",
+   "sha1": "e8c4f9f0b64da3280feef6e4714fc1e0518869c4",
+   "url": "https://github.com/juandiprron/jdp2102-launcher/releases/download/manhunt-v1.0.0/e8c4f9f0b6-voicechat_api-2.6.20-a75144d119029c80.jar"
+  }
+ ]
+}
