@@ -29,7 +29,12 @@
    "background": "https://raw.githubusercontent.com/juandiprron/jdp2102-launcher/main/instances/manhunt/background.png",
    "manifest": "https://raw.githubusercontent.com/juandiprron/jdp2102-launcher/main/instances/manhunt/manifest.json",
    "public": false,
-   "players": []
+   "players": [
+    {
+     "name": "Vnxsitoow",
+     "uuid": "75556423bc5a40dd9d6839a869b3e98c"
+    }
+   ]
   }
  ]
 }
